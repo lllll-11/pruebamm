@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: white;
+  font-family: system-ui, sans-serif;
+}
+
+.page {
+  overflow-x: hidden;
+}
+
+.spacer {
+  height: 100vh;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.char {
+  display: inline-block;
+  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  will-change: transform, opacity;
+}
